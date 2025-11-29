@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>SportsStore</title>
+    <link href="/lib/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+    
+    <style>
+        :root {
+            --bd-violet-rgb: 112.520718,44.062154,249.437846;
+            --bg-my-color-light: 106, 108, 200;
+            --bg-my-color: 106, 70, 200;
+        }
+        
+        .custom-container {
+            margin: auto;
+            padding: 15px;
+            max-width: 992px;
+        }
+
+        #categories a {
+            color: rgba(0,0,0,0.65);
+            padding: .1875rem .5rem;
+            margin-top: .125rem;
+            margin-left: 1rem;
+            text-decoration: none;
+            background-color: transparent;
+        }
+
+        #categories a.active {
+            font-weight: 700;
+            color: white;
+            background-color: rgba(var(--bg-my-color));
+        }
+        
+        #categories a:hover {
+            color: white;
+            background-color: rgba(var(--bg-my-color-light));
+        }
+    </style>
+</head>
+<body>
+<div>
+    <div class="bg-dark text-white p-2">
+        <span class="navbar-brand ml-2">SPORTS STORE</span>
+    </div>
+    <div class="custom-container row">
+        <div id="categories" class="col-3">
+            Put something useful here later
+        </div>
+        <div class="col-9">
+            @RenderBody()
+        </div>
+    </div>
+</div>
+</body>
+</html>
